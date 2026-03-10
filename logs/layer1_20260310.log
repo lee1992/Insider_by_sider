@@ -1,0 +1,370 @@
+[2026-03-10 20:29:31] INFO     layer1 | ============================================================
+[2026-03-10 20:29:31] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 20:29:31] INFO     layer1 | ============================================================
+[2026-03-10 20:29:31] INFO     pool_mgr | 未找到历史股票池文件，将从头生成。
+[2026-03-10 20:29:31] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 20:29:31] INFO     pool_mgr | 异常池文件不存在，创建空文件: V:\pythonproject20240816\Insider_by_sider\pools\abnormal_pool.csv
+[2026-03-10 20:29:31] INFO     pool_mgr | 手动池文件不存在，使用默认列表初始化: V:\pythonproject20240816\Insider_by_sider\pools\manual_pool.txt
+[2026-03-10 20:29:31] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 20:29:33] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 20:29:33] WARNING  layer1 | 代理不可用，尝试回退到历史缓存...
+[2026-03-10 20:29:33] ERROR    layer1 | ❌ 无 Wikipedia 数据且无历史缓存，仅使用本地池（abnormal + manual）。
+[2026-03-10 20:29:33] INFO     pool_mgr | 合并后去重: 35 只标的 (Tier1=0, Tier2=35, Tier3=0, Tier4=0, Tier5=0)
+[2026-03-10 20:29:33] INFO     sub_guard | 当前合并后标的总数: 35 | 安全阈值: 900
+[2026-03-10 20:29:33] INFO     sub_guard | ✅ 未超限，剩余额度: 865
+[2026-03-10 20:29:33] INFO     pool_mgr | ✅ 最终股票池已保存:
+   CSV: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+   TXT: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.txt
+   归档: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_20260310_202931.csv
+   标的总数: 35
+[2026-03-10 20:29:33] INFO     layer1 | 
+============================================================
+[2026-03-10 20:29:33] INFO     layer1 | 📊 Layer 1 股票池生成完毕 — 汇总
+[2026-03-10 20:29:33] INFO     layer1 | ============================================================
+[2026-03-10 20:29:33] INFO     layer1 |    manual_pool          :    35
+[2026-03-10 20:29:33] INFO     layer1 |    TOTAL                :    35
+[2026-03-10 20:29:33] INFO     layer1 |    安全阈值              : 900
+[2026-03-10 20:29:33] INFO     layer1 |    剩余额度              : 865
+[2026-03-10 20:29:33] INFO     layer1 | ============================================================
+[2026-03-10 20:29:33] INFO     main | 
+🎉 股票池已生成: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+[2026-03-10 20:29:33] INFO     main | 检测到交互环境 (Jupyter/IPython)，自动执行 main()...
+[2026-03-10 20:29:33] INFO     layer1 | ============================================================
+[2026-03-10 20:29:33] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 20:29:33] INFO     layer1 | ============================================================
+[2026-03-10 20:29:33] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 20:29:33] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 20:29:33] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 20:29:33] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 20:29:34] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 20:29:34] WARNING  layer1 | 代理不可用，尝试回退到历史缓存...
+[2026-03-10 20:29:34] WARNING  layer1 | ⚠️  使用历史缓存的 Wikipedia 数据（可能已过期）
+[2026-03-10 20:29:34] INFO     pool_mgr | 历史归档: V:\pythonproject20240816\Insider_by_sider\history\layer1_final_pool_20260310_202931.csv
+[2026-03-10 20:29:34] INFO     pool_mgr | 合并后去重: 35 只标的 (Tier1=0, Tier2=35, Tier3=0, Tier4=0, Tier5=0)
+[2026-03-10 20:29:34] INFO     sub_guard | 当前合并后标的总数: 35 | 安全阈值: 900
+[2026-03-10 20:29:34] INFO     sub_guard | ✅ 未超限，剩余额度: 865
+[2026-03-10 20:29:34] INFO     pool_mgr | ✅ 最终股票池已保存:
+   CSV: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+   TXT: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.txt
+   归档: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_20260310_202931.csv
+   标的总数: 35
+[2026-03-10 20:29:34] INFO     layer1 | 
+============================================================
+[2026-03-10 20:29:34] INFO     layer1 | 📊 Layer 1 股票池生成完毕 — 汇总
+[2026-03-10 20:29:34] INFO     layer1 | ============================================================
+[2026-03-10 20:29:34] INFO     layer1 |    manual_pool          :    35
+[2026-03-10 20:29:34] INFO     layer1 |    TOTAL                :    35
+[2026-03-10 20:29:34] INFO     layer1 |    安全阈值              : 900
+[2026-03-10 20:29:34] INFO     layer1 |    剩余额度              : 865
+[2026-03-10 20:29:34] INFO     layer1 | ============================================================
+[2026-03-10 20:29:34] INFO     main | 
+🎉 股票池已生成: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+[2026-03-10 20:43:44] INFO     layer1 | ============================================================
+[2026-03-10 20:43:44] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 20:43:44] INFO     layer1 | ============================================================
+[2026-03-10 20:43:44] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 20:43:44] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 20:43:44] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 20:43:44] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 20:43:45] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 20:43:45] WARNING  layer1 | 代理不可用，尝试回退到历史缓存...
+[2026-03-10 20:43:45] WARNING  layer1 | ⚠️  使用历史缓存的 Wikipedia 数据（可能已过期）
+[2026-03-10 20:43:45] INFO     pool_mgr | 历史归档: V:\pythonproject20240816\Insider_by_sider\history\layer1_final_pool_20260310_204344.csv
+[2026-03-10 20:43:45] INFO     pool_mgr | 合并后去重: 35 只标的 (Tier1=0, Tier2=35, Tier3=0, Tier4=0, Tier5=0)
+[2026-03-10 20:43:45] INFO     sub_guard | 当前合并后标的总数: 35 | 安全阈值: 900
+[2026-03-10 20:43:45] INFO     sub_guard | ✅ 未超限，剩余额度: 865
+[2026-03-10 20:43:45] INFO     pool_mgr | ✅ 最终股票池已保存:
+   CSV: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+   TXT: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.txt
+   归档: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_20260310_204344.csv
+   标的总数: 35
+[2026-03-10 20:43:45] INFO     layer1 | 
+============================================================
+[2026-03-10 20:43:45] INFO     layer1 | 📊 Layer 1 股票池生成完毕 — 汇总
+[2026-03-10 20:43:45] INFO     layer1 | ============================================================
+[2026-03-10 20:43:45] INFO     layer1 |    manual_pool          :    35
+[2026-03-10 20:43:45] INFO     layer1 |    TOTAL                :    35
+[2026-03-10 20:43:45] INFO     layer1 |    安全阈值              : 900
+[2026-03-10 20:43:45] INFO     layer1 |    剩余额度              : 865
+[2026-03-10 20:43:45] INFO     layer1 | ============================================================
+[2026-03-10 20:43:45] INFO     main | 
+🎉 股票池已生成: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+[2026-03-10 20:43:45] INFO     main | 检测到交互环境 (Jupyter/IPython)，自动执行 main()...
+[2026-03-10 20:43:45] INFO     layer1 | ============================================================
+[2026-03-10 20:43:45] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 20:43:45] INFO     layer1 | ============================================================
+[2026-03-10 20:43:45] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 20:43:45] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 20:43:45] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 20:43:45] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 20:43:45] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 20:43:45] WARNING  layer1 | 代理不可用，尝试回退到历史缓存...
+[2026-03-10 20:43:45] WARNING  layer1 | ⚠️  使用历史缓存的 Wikipedia 数据（可能已过期）
+[2026-03-10 20:43:45] INFO     pool_mgr | 历史归档: V:\pythonproject20240816\Insider_by_sider\history\layer1_final_pool_20260310_204344.csv
+[2026-03-10 20:43:45] INFO     pool_mgr | 合并后去重: 35 只标的 (Tier1=0, Tier2=35, Tier3=0, Tier4=0, Tier5=0)
+[2026-03-10 20:43:45] INFO     sub_guard | 当前合并后标的总数: 35 | 安全阈值: 900
+[2026-03-10 20:43:45] INFO     sub_guard | ✅ 未超限，剩余额度: 865
+[2026-03-10 20:43:45] INFO     pool_mgr | ✅ 最终股票池已保存:
+   CSV: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+   TXT: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.txt
+   归档: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_20260310_204344.csv
+   标的总数: 35
+[2026-03-10 20:43:45] INFO     layer1 | 
+============================================================
+[2026-03-10 20:43:45] INFO     layer1 | 📊 Layer 1 股票池生成完毕 — 汇总
+[2026-03-10 20:43:45] INFO     layer1 | ============================================================
+[2026-03-10 20:43:45] INFO     layer1 |    manual_pool          :    35
+[2026-03-10 20:43:45] INFO     layer1 |    TOTAL                :    35
+[2026-03-10 20:43:45] INFO     layer1 |    安全阈值              : 900
+[2026-03-10 20:43:45] INFO     layer1 |    剩余额度              : 865
+[2026-03-10 20:43:45] INFO     layer1 | ============================================================
+[2026-03-10 20:43:45] INFO     main | 
+🎉 股票池已生成: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+[2026-03-10 20:44:17] INFO     layer1 | ============================================================
+[2026-03-10 20:44:17] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 20:44:17] INFO     layer1 | ============================================================
+[2026-03-10 20:44:17] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 20:44:17] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 20:44:17] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 20:44:17] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 20:44:20] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 20:44:20] WARNING  layer1 | 代理不可用，尝试回退到历史缓存...
+[2026-03-10 20:44:20] WARNING  layer1 | ⚠️  使用历史缓存的 Wikipedia 数据（可能已过期）
+[2026-03-10 20:44:20] INFO     pool_mgr | 历史归档: V:\pythonproject20240816\Insider_by_sider\history\layer1_final_pool_20260310_204344.csv
+[2026-03-10 20:44:20] INFO     pool_mgr | 合并后去重: 35 只标的 (Tier1=0, Tier2=35, Tier3=0, Tier4=0, Tier5=0)
+[2026-03-10 20:44:20] INFO     sub_guard | 当前合并后标的总数: 35 | 安全阈值: 900
+[2026-03-10 20:44:20] INFO     sub_guard | ✅ 未超限，剩余额度: 865
+[2026-03-10 20:44:20] INFO     pool_mgr | ✅ 最终股票池已保存:
+   CSV: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+   TXT: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.txt
+   归档: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_20260310_204344.csv
+   标的总数: 35
+[2026-03-10 20:44:20] INFO     layer1 | 
+============================================================
+[2026-03-10 20:44:20] INFO     layer1 | 📊 Layer 1 股票池生成完毕 — 汇总
+[2026-03-10 20:44:20] INFO     layer1 | ============================================================
+[2026-03-10 20:44:20] INFO     layer1 |    manual_pool          :    35
+[2026-03-10 20:44:20] INFO     layer1 |    TOTAL                :    35
+[2026-03-10 20:44:20] INFO     layer1 |    安全阈值              : 900
+[2026-03-10 20:44:20] INFO     layer1 |    剩余额度              : 865
+[2026-03-10 20:44:20] INFO     layer1 | ============================================================
+[2026-03-10 20:46:27] INFO     main | ============================================================
+[2026-03-10 20:46:27] INFO     main | Layer 1 股票池生成器启动
+[2026-03-10 20:46:27] INFO     main | ============================================================
+[2026-03-10 20:46:35] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 20:46:40] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 20:46:47] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 20:46:49] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 20:48:51] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 20:49:00] INFO     wiki_scraper | 正在抓取 NASDAQ-100 ... URL: https://en.wikipedia.org/wiki/Nasdaq-100
+[2026-03-10 20:49:01] WARNING  network | 请求失败 (第 1/3 次): https://en.wikipedia.org/wiki/Nasdaq-100 -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Nasdaq-100
+[2026-03-10 20:49:01] WARNING  network | 请求失败 (第 2/3 次): https://en.wikipedia.org/wiki/Nasdaq-100 -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Nasdaq-100
+[2026-03-10 20:49:02] WARNING  network | 请求失败 (第 3/3 次): https://en.wikipedia.org/wiki/Nasdaq-100 -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Nasdaq-100
+[2026-03-10 20:49:02] ERROR    wiki_scraper | 抓取 NASDAQ-100 失败，跳过该指数: 请求 https://en.wikipedia.org/wiki/Nasdaq-100 在 3 次重试后仍然失败: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Nasdaq-100
+[2026-03-10 20:49:02] INFO     wiki_scraper | 正在抓取 DJIA ... URL: https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average
+[2026-03-10 20:49:04] WARNING  network | 请求失败 (第 1/3 次): https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average
+[2026-03-10 20:49:06] WARNING  network | 请求失败 (第 2/3 次): https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average
+[2026-03-10 20:49:07] WARNING  network | 请求失败 (第 3/3 次): https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average
+[2026-03-10 20:49:07] ERROR    wiki_scraper | 抓取 DJIA 失败，跳过该指数: 请求 https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average 在 3 次重试后仍然失败: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average
+[2026-03-10 20:49:07] INFO     wiki_scraper | 正在抓取 S&P 500 ... URL: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+[2026-03-10 20:49:07] WARNING  network | 请求失败 (第 1/3 次): https://en.wikipedia.org/wiki/List_of_S%26P_500_companies -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+[2026-03-10 20:49:09] WARNING  network | 请求失败 (第 2/3 次): https://en.wikipedia.org/wiki/List_of_S%26P_500_companies -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+[2026-03-10 20:49:09] WARNING  network | 请求失败 (第 3/3 次): https://en.wikipedia.org/wiki/List_of_S%26P_500_companies -> 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+[2026-03-10 20:49:09] ERROR    wiki_scraper | 抓取 S&P 500 失败，跳过该指数: 请求 https://en.wikipedia.org/wiki/List_of_S%26P_500_companies 在 3 次重试后仍然失败: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+[2026-03-10 20:54:41] ERROR    network | ❌ 请求超时，请检查网络/代理延迟
+[2026-03-10 20:58:19] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 20:58:26] INFO     layer1 | ============================================================
+[2026-03-10 20:58:26] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 20:58:26] INFO     layer1 | ============================================================
+[2026-03-10 20:58:26] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 20:58:34] INFO     layer1 | ============================================================
+[2026-03-10 20:58:34] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 20:58:34] INFO     layer1 | ============================================================
+[2026-03-10 20:58:36] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 20:58:44] INFO     layer1 | 🔄 强制更新模式
+[2026-03-10 20:58:48] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 20:58:48] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 20:58:56] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 21:00:15] INFO     layer1 | ============================================================
+[2026-03-10 21:00:15] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 21:00:15] INFO     layer1 | ============================================================
+[2026-03-10 21:00:15] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 21:00:15] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 21:00:15] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 21:00:15] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 21:00:17] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 21:00:17] WARNING  layer1 | 代理不可用，尝试回退到历史缓存...
+[2026-03-10 21:00:17] WARNING  layer1 | ⚠️  使用历史缓存的 Wikipedia 数据（可能已过期）
+[2026-03-10 21:00:17] INFO     pool_mgr | 历史归档: V:\pythonproject20240816\Insider_by_sider\history\layer1_final_pool_20260310_210015.csv
+[2026-03-10 21:00:17] INFO     pool_mgr | 合并后去重: 35 只标的 (Tier1=0, Tier2=35, Tier3=0, Tier4=0, Tier5=0)
+[2026-03-10 21:00:17] INFO     sub_guard | 当前合并后标的总数: 35 | 安全阈值: 900
+[2026-03-10 21:00:17] INFO     sub_guard | ✅ 未超限，剩余额度: 865
+[2026-03-10 21:00:17] INFO     pool_mgr | ✅ 最终股票池已保存:
+   CSV: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+   TXT: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.txt
+   归档: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_20260310_210015.csv
+   标的总数: 35
+[2026-03-10 21:00:17] INFO     layer1 | 
+============================================================
+[2026-03-10 21:00:17] INFO     layer1 | 📊 Layer 1 股票池生成完毕 — 汇总
+[2026-03-10 21:00:17] INFO     layer1 | ============================================================
+[2026-03-10 21:00:17] INFO     layer1 |    manual_pool          :    35
+[2026-03-10 21:00:17] INFO     layer1 |    TOTAL                :    35
+[2026-03-10 21:00:17] INFO     layer1 |    安全阈值              : 900
+[2026-03-10 21:00:17] INFO     layer1 |    剩余额度              : 865
+[2026-03-10 21:00:17] INFO     layer1 | ============================================================
+[2026-03-10 21:00:17] INFO     main | 
+🎉 股票池已生成: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+[2026-03-10 21:00:17] INFO     main | 检测到交互环境 (Jupyter/IPython)，自动执行 main()...
+[2026-03-10 21:00:17] INFO     layer1 | ============================================================
+[2026-03-10 21:00:17] INFO     layer1 | Layer 1 股票池生成器启动
+[2026-03-10 21:00:17] INFO     layer1 | ============================================================
+[2026-03-10 21:00:17] INFO     pool_mgr | 已加载历史股票池: 35 只标的 (V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv)
+[2026-03-10 21:00:17] INFO     layer1 | 首次运行，尚无更新记录。
+[2026-03-10 21:00:17] INFO     pool_mgr | 异常池加载: 0 只标的
+[2026-03-10 21:00:17] INFO     pool_mgr | 手动池加载: 35 只标的
+[2026-03-10 21:00:18] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
+[2026-03-10 21:00:18] WARNING  layer1 | 代理不可用，尝试回退到历史缓存...
+[2026-03-10 21:00:18] WARNING  layer1 | ⚠️  使用历史缓存的 Wikipedia 数据（可能已过期）
+[2026-03-10 21:00:18] INFO     pool_mgr | 历史归档: V:\pythonproject20240816\Insider_by_sider\history\layer1_final_pool_20260310_210015.csv
+[2026-03-10 21:00:18] INFO     pool_mgr | 合并后去重: 35 只标的 (Tier1=0, Tier2=35, Tier3=0, Tier4=0, Tier5=0)
+[2026-03-10 21:00:18] INFO     sub_guard | 当前合并后标的总数: 35 | 安全阈值: 900
+[2026-03-10 21:00:18] INFO     sub_guard | ✅ 未超限，剩余额度: 865
+[2026-03-10 21:00:18] INFO     pool_mgr | ✅ 最终股票池已保存:
+   CSV: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+   TXT: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.txt
+   归档: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_20260310_210015.csv
+   标的总数: 35
+[2026-03-10 21:00:18] INFO     layer1 | 
+============================================================
+[2026-03-10 21:00:18] INFO     layer1 | 📊 Layer 1 股票池生成完毕 — 汇总
+[2026-03-10 21:00:18] INFO     layer1 | ============================================================
+[2026-03-10 21:00:18] INFO     layer1 |    manual_pool          :    35
+[2026-03-10 21:00:18] INFO     layer1 |    TOTAL                :    35
+[2026-03-10 21:00:18] INFO     layer1 |    安全阈值              : 900
+[2026-03-10 21:00:18] INFO     layer1 |    剩余额度              : 865
+[2026-03-10 21:00:18] INFO     layer1 | ============================================================
+[2026-03-10 21:00:18] INFO     main | 
+🎉 股票池已生成: V:\pythonproject20240816\Insider_by_sider\output\layer1_stock_pool_latest.csv
+[2026-03-10 21:00:27] ERROR    network | 
+[91m============================================================
+  ❌ 代理连接失败！无法访问 Wikipedia
+============================================================[0m
+[93m  请逐项排查：
+  1. V2rayN 是否已启动？
+  2. 代理端口是否为 10809？（当前配置: http://127.0.0.1:10809）
+  3. 系统代理模式是否为 '全局' 或 '规则'？
+  4. 防火墙 / 杀毒软件是否拦截了本地代理？
+[0m
+  原始错误: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Main_Page
+
